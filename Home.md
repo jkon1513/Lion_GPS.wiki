@@ -1,19 +1,18 @@
-Welcome to the ASE2018 wiki!
+Welcome to the ASE2018 wiki!  
+this wiki is where we will put documentation for our project. it will ideally include technical docs, status reports and etc.....
 
-Authors:
-Jason Konikow
-Christopher Thomas
-William Armfield
-Luigi A. Pastore Pica
+# Authors:  
+Jason Konikow .  
+Christopher Thomas .  
+William Armfield .  
+Luigi A. Pastore Pica 
 
-this wiki is where we will put documentation for our project. it will ideally include typical docs, status reports and etc.....
+# Project info:
+name: ???    
+Summary: ???    
+Platform: Android . 
 
-Project info:
-name: ???
-Summary: ???
-Platform: Android
-
-Development info:
-Language: java
-Dev platform: Android Studio
-Dev OS: macOSX
+# Development info:
+Language: java .  
+Dev platform: Android Studio .  
+Dev OS: macOSX . 
