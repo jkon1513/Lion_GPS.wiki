@@ -8,8 +8,8 @@ William Armfield .
 Luigi A. Pastore Pica 
 
 # Project info:
-name: ???    
-Summary: ???    
+name: Lion GPS   
+Summary: An application that provides walking directions to and from buildings on Columbia.   
 Platform: Android . 
 
 # Development info:
