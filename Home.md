@@ -16,5 +16,6 @@ Platform: Android .
 Language: java .  
 Dev platform: Android Studio .  
 Dev OS: macOSX . 
+  
 Testing suite: Travis CI, PMD 
 
