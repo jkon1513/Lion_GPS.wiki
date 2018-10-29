@@ -1,5 +1,5 @@
 
-Ensure that your `app/build.gradle` has the following implementations:
+Ensure that your `app/build.gradle` has the following implementations within `dependencies`:
    
 ```
     implementation 'com.google.firebase:firebase-core:16.0.4'
