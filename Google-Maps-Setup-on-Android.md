@@ -67,3 +67,4 @@ dependencies {
       android:name="org.apache.http.legacy"
       android:required="false" />
 ```
+This method is not preferred because what happens is that android studio auto modifies your manifest and gradle files and if the versions of the libraries differ from ones you had implemented before this point then it causes all sorts of trouble and can be challenging to debug unless you know what you are looking for. 
