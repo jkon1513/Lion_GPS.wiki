@@ -11,6 +11,6 @@ In order to build lionGPS on your personal machine you must follow these steps:
 # Testing
 
 All unit tests for LionGps are in the `Test` package and are run in the following manner
-* in your terminal navigate to the `src` directory where the `gradle*` executable is located
-* run `./gradle test` in the terminal to run the entire test suite
+* in your terminal navigate to the `src` directory where the `gradlew*` executable is located
+* run `./gradlew test` in the terminal to run the entire test suite
 * alternatively in android studio if you open any single test class you can run them individually by clicking the play icon next to the class header, or you can even run single test methods inside of that class by clicking the small play button next to the method headers. 
